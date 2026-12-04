@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#EAE4DA"/>
+    </radialGradient>
+    <linearGradient id="walnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6F4E37"/>
+      <stop offset="50%" stop-color="#533724"/>
+      <stop offset="100%" stop-color="#3B2416"/>
+    </linearGradient>
+    <linearGradient id="alu" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4D4D8"/>
+      <stop offset="50%" stop-color="#A1A1AA"/>
+      <stop offset="100%" stop-color="#71717A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="610" rx="250" ry="38" fill="#18181B" opacity="0.12"/>
+  <!-- Walnut base -->
+  <rect x="175" y="510" width="450" height="82" rx="18" fill="url(#walnut)"/>
+  <rect x="175" y="510" width="450" height="14" rx="7" fill="#8A6347" opacity="0.5"/>
+  <!-- Earbud pad on base -->
+  <circle cx="520" cy="510" r="46" fill="#27272A"/>
+  <circle cx="520" cy="510" r="36" fill="#3F3F46"/>
+  <!-- Brushed aluminum arm -->
+  <path d="M295 510 L295 340 Q295 310 325 310 L355 310" fill="none" stroke="url(#alu)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Watch arm -->
+  <path d="M405 510 L405 395 L465 395" fill="none" stroke="url(#alu)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="485" cy="395" r="34" fill="#18181B" stroke="url(#alu)" stroke-width="6"/>
+  <circle cx="485" cy="395" r="18" fill="#27272A"/>
+  <!-- Main MagSafe puck -->
+  <g transform="translate(300 280) rotate(-14)">
+    <circle cx="0" cy="0" r="88" fill="#27272A" stroke="url(#alu)" stroke-width="8"/>
+    <circle cx="0" cy="0" r="68" fill="#18181B"/>
+    <circle cx="0" cy="0" r="32" fill="none" stroke="#B45309" stroke-width="4" opacity="0.8"/>
+    <rect x="-4" y="-44" width="8" height="14" rx="4" fill="#B45309" opacity="0.8"/>
+  </g>
+</svg>

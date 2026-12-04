@@ -1,0 +1,23 @@
+{
+  "name": "velora-ecommerce",
+  "version": "1.0.0",
+  "description": "VELORA — Full-stack curated e-commerce storefront with Express.js, SQLite, authentication, shopping cart, order processing, wishlist, reviews, and admin dashboard.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "seed": "node --no-warnings src/db/seed.js",
+    "test": "node --no-warnings --test tests/api.test.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "express",
+    "sqlite",
+    "nodejs",
+    "fullstack"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

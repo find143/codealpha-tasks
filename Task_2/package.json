@@ -1,0 +1,27 @@
+{
+  "name": "orbit-rtc",
+  "version": "1.0.0",
+  "description": "ORBIT — Real-time video conferencing & collaboration platform with WebRTC, Socket.IO, E2EE (AES-256-GCM), screen sharing, file sharing, collaborative whiteboard, and live polls.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "test": "node --no-warnings --test tests/rtc.test.js"
+  },
+  "keywords": [
+    "webrtc",
+    "socketio",
+    "video-conferencing",
+    "whiteboard",
+    "e2ee",
+    "collaboration"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

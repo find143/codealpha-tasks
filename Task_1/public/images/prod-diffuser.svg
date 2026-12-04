@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#EAE4DA"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5DDD0"/>
+      <stop offset="50%" stop-color="#D2C7B8"/>
+      <stop offset="100%" stop-color="#B9AC9A"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="625" rx="185" ry="34" fill="#18181B" opacity="0.12"/>
+  <!-- Soft mist plume -->
+  <path d="M385 265 Q360 200 390 140 Q420 95 395 55 Q435 100 420 155 Q405 210 415 265 Z" fill="url(#mist)"/>
+  <!-- Brushed brass ring base -->
+  <rect x="275" y="572" width="250" height="32" rx="12" fill="#B47B38"/>
+  <!-- Sculptural matte stone vessel -->
+  <path d="M268 580 C255 470 280 350 345 270 L455 270 C520 350 545 470 532 580 Z" fill="url(#stone)"/>
+  <ellipse cx="400" cy="270" rx="55" ry="12" fill="#9E9180"/>
+  <ellipse cx="400" cy="270" rx="16" ry="5" fill="#3F3F46"/>
+  <!-- Warm indicator LED -->
+  <circle cx="400" cy="542" r="5" fill="#E07A42"/>
+</svg>
